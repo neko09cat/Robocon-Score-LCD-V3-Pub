@@ -1,0 +1,29 @@
+name: viewer
+description: "Scoreboard Viewer Application"
+
+publish_to: "none"
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.4.4 <4.0.0"
+  flutter: ">=1.17.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  web_socket_channel: ^2.4.0
+  cupertino_icons: ^1.0.6
+  audioplayers: ^5.2.1
+  team:
+    path: ../libs/class/team
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/audio/
